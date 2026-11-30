@@ -271,7 +271,7 @@ server {
 server {
 	listen 127.0.0.1:10090;
 	location / {
-		return 307 https://{{ domain }}/dashboard/#/sites/new?domain=$host;
+		return 307 https://{{ domain }}/;
 	}
 }
 
